@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drum Beating Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Drum Beating Machine 🥁</h1>
+
+    <div class="controls">
+      <button id="play">▶️ Play</button>
+      <button id="stop">⏹ Stop</button>
+      <label for="bpm">BPM: <span id="bpmValue">120</span></label>
+      <input type="range" id="bpm" min="60" max="200" value="120">
+    </div>
+
+    <div class="pads">
+      <div class="pad" data-key="Q">Q<br><small>Kick</small></div>
+      <div class="pad" data-key="W">W<br><small>Snare</small></div>
+      <div class="pad" data-key="E">E<br><small>HiHat</small></div>
+      <div class="pad" data-key="A">A<br><small>Tom</small></div>
+      <div class="pad" data-key="S">S<br><small>Clap</small></div>
+      <div class="pad" data-key="D">D<br><small>Crash</small></div>
+      <div class="pad" data-key="Z">Z<br><small>Perc</small></div>
+      <div class="pad" data-key="X">X<br><small>Open</small></div>
+      <div class="pad" data-key="C">C<br><small>Love</small></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

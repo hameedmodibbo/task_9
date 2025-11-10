@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #111;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #ff3366;
+  letter-spacing: 2px;
+}
+
+.controls {
+  margin-bottom: 1.5rem;
+}
+
+.controls button {
+  background: #ff3366;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.controls button:hover {
+  background: #ff6699;
+}
+
+#bpm {
+  width: 150px;
+  margin-top: 10px;
+}
+
+.pads {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.pad {
+  background: #222;
+  border-radius: 12px;
+  padding: 30px 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.1s;
+  box-shadow: 0 0 10px rgba(255, 51, 102, 0.2);
+}
+
+.pad small {
+  display: block;
+  color: #ccc;
+  font-size: 0.8rem;
+}
+
+.pad.active {
+  background: #ff3366;
+  transform: scale(0.95);
+  box-shadow: 0 0 20px #ff3366;
+}
